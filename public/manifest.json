@@ -1,0 +1,13 @@
+{
+  "name": "Vamo al Chim",
+  "short_name": "Chim",
+  "description": "Tu registro de entrenamiento personal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111110",
+  "theme_color": "#111110",
+  "icons": [
+    { "src": "/icon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
